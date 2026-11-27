@@ -1,6 +1,6 @@
 # Local database
 
-Night Code uses Bun SQLite with Drizzle ORM and Kit pinned together at `1.0.0-rc.4`.
+Night Code uses Bun SQLite with Drizzle ORM and Kit pinned together at `1.0.0-rc.6`.
 The repository uses the v1 relations API and v3 migration directories. Installing the npm
 `latest` tags for these two packages currently selects older incompatible release lines;
 see the [dependency review](dependency-review.md).

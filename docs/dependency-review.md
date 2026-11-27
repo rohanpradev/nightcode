@@ -1,6 +1,17 @@
-# Dependency review — October 25, 2026
+# Dependency review
 
-## Current refresh
+## November 24 refresh
+
+The runtime minimum, package manager, Bun types, and CI now use [Bun 1.4.5](https://bun.com/blog/bun-v1.4.5).
+Both sides of the HTTP API use [Hono 4.13.21](https://github.com/honojs/hono/releases/tag/v4.13.21).
+The CLI uses OpenTUI Core and React 0.9.9 with React 19.3.1, the current stable React release.
+The server and shared packages use AI SDK 7.0.181. The server uses MCP 2.0.104 and dotenv 18.0.10,
+and the workspace linter uses Biome 2.6.8.
+
+Drizzle ORM and Kit both advanced to 1.0.0-rc.6 on the repository's existing v1 release-candidate channel.
+Their npm `latest` tags still point to the older 0.x migration tooling.
+
+## October 25 refresh
 
 Registry checks on October 25 found four new patch releases, now selected in the frozen lockfile:
 

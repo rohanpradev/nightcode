@@ -7,7 +7,7 @@ is required; provider API keys are not used.
 
 ## Quick start
 
-Install [Bun 1.4.4](https://bun.com/blog/bun-v1.4.4) or newer (`bun upgrade` updates an existing install).
+Install [Bun 1.4.5](https://bun.com/blog/bun-v1.4.5) or newer (`bun upgrade` updates an existing install).
 
 ```powershell
 bun install
@@ -95,8 +95,8 @@ See the [live test results](docs/live-gateway-tests-2026-10-07.md) for costs and
 - Atomic, idempotent approval resolution so a repeated response cannot execute a tool twice.
 - CLI startup validation, truthful pending/succeeded/failed tool traces, detailed approval cards,
   and a save-before-exit lifecycle.
-- Bun 1.4.4's built-in formatter and TypeScript checker, Drizzle ORM/Kit 1.0.0-rc.4,
-  AI SDK 7.0.153 with MCP 2.0.84, OpenTUI 0.6.8, React 19.3.1, Hono 4.13.14, Biome 2.6.3 for linting, and focused regression suites.
+- Bun 1.4.5's built-in formatter and TypeScript checker, Drizzle ORM/Kit 1.0.0-rc.6,
+  AI SDK 7.0.181 with MCP 2.0.104, OpenTUI 0.9.9, React 19.3.1, Hono 4.13.21, Biome 2.6.8 for linting, and focused regression suites.
 - Demand-driven HTTP streaming with cancellation cleanup, client events bounded by UTF-8 bytes, and
   failure-preserving run outcomes.
 - Streaming line reads that return a bounded prefix of oversized lines, and repository search/indexing
@@ -196,7 +196,7 @@ bun run clean
 ```
 
 The GitHub Actions workflow runs `bun ci`, `bun run verify`, and randomized repeat tests on
-Windows and Linux with Bun 1.4.4. Actions are pinned to commit hashes and coverage is retained
+Windows and Linux with Bun 1.4.5. Actions are pinned to commit hashes and coverage is retained
 for 14 days. Local package binaries run with `bunx --no-install`, so a missing development
 dependency fails instead of being downloaded implicitly.
 
